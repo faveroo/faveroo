@@ -14,10 +14,6 @@ I'm a backend developer based in Avaré, São Paulo, Brazil. I study Systems Ana
 
 [Browse all public repositories](https://github.com/faveroo?tab=repositories)
 
-<p align="center">
-  <img src="./assets/coding.gif" width="560" alt="A PHP snippet with my name and main tools being typed and run in a terminal" />
-</p>
-
 ## GitHub stats
 
 <p align="center">
