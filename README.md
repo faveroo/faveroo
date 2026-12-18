@@ -11,20 +11,46 @@ I work mainly with **PHP and Laravel** and also write **Gleam** for the Erlang V
 
 ## Tech stack
 
-**Backend**  
-![PHP](https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=AEB6E4) ![Laravel](https://img.shields.io/badge/Laravel-181818?style=flat-square&logo=laravel&logoColor=FF5148) ![Gleam / BEAM](https://img.shields.io/badge/Gleam%20%2F%20BEAM-181818?style=flat-square&logo=gleam&logoColor=FFAFF3)
+**Backend** <sub>· PHP · Laravel · Gleam / BEAM</sub>
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=79B8FF) ![Inertia.js](https://img.shields.io/badge/Inertia.js-181818?style=flat-square&logo=inertia&logoColor=B6A4FF)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/php-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/php-light.svg" width="44" height="44" alt="PHP" title="PHP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/laravel-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/laravel-light.svg" width="44" height="44" alt="Laravel" title="Laravel" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/gleam-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/gleam-light.svg" width="44" height="44" alt="Gleam / BEAM" title="Gleam / BEAM" /></picture>
+</p>
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=8AB4E6) ![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=68B2D8) ![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb&logoColor=47C76B)
+**Frontend** <sub>· React · TypeScript · Inertia.js</sub>
 
-**Infrastructure**  
-![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker&logoColor=69B6FF) ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F9826C) ![Linux](https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux&logoColor=FCC624) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-181818?style=flat-square&logo=rabbitmq&logoColor=FF934D)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/react-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/react-light.svg" width="44" height="44" alt="React" title="React" /></picture>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/inertia.svg" width="44" height="44" alt="Inertia.js" title="Inertia.js" />
+</p>
 
-**Currently learning**  
-![Rust](https://img.shields.io/badge/Rust-181818?style=flat-square&logo=rust&logoColor=FFFFFF)
+**Databases** <sub>· PostgreSQL · MySQL · MongoDB</sub>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postgresql-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postgresql-light.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/mysql-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/mysql-light.svg" width="44" height="44" alt="MySQL" title="MySQL" /></picture>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/mongodb.svg" width="44" height="44" alt="MongoDB" title="MongoDB" />
+</p>
+
+**Infrastructure** <sub>· Docker · Git · Linux · RabbitMQ</sub>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/docker-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/docker-light.svg" width="44" height="44" alt="Docker" title="Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/git-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/git-light.svg" width="44" height="44" alt="Git" title="Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/linux-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/linux-light.svg" width="44" height="44" alt="Linux" title="Linux" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/rabbitmq-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/rabbitmq-light.svg" width="44" height="44" alt="RabbitMQ" title="RabbitMQ" /></picture>
+</p>
+
+**Currently learning** <sub>· Rust</sub>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/rust-dark.svg" /><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/rust-light.svg" width="44" height="44" alt="Rust" title="Rust" /></picture>
+</p>
+
+<sub>Icons by <a href="https://github.com/LelouchFR/skill-icons">Go Skill Icons</a>.</sub>
 
 ## Selected projects
 
