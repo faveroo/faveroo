@@ -9,6 +9,23 @@
 
 I work mainly with **PHP and Laravel** and also write **Gleam** for the Erlang VM. I’m based in Avaré, São Paulo, Brazil, and study Systems Analysis and Development.
 
+## Tech stack
+
+**Backend**  
+![PHP](https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=AEB6E4) ![Laravel](https://img.shields.io/badge/Laravel-181818?style=flat-square&logo=laravel&logoColor=FF5148) ![Gleam / BEAM](https://img.shields.io/badge/Gleam%20%2F%20BEAM-181818?style=flat-square&logo=gleam&logoColor=FFAFF3)
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=79B8FF) ![Inertia.js](https://img.shields.io/badge/Inertia.js-181818?style=flat-square&logo=inertia&logoColor=B6A4FF)
+
+**Databases**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=8AB4E6) ![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=68B2D8) ![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb&logoColor=47C76B)
+
+**Infrastructure**  
+![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker&logoColor=69B6FF) ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F9826C) ![Linux](https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux&logoColor=FCC624) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-181818?style=flat-square&logo=rabbitmq&logoColor=FF934D)
+
+**Currently learning**  
+![Rust](https://img.shields.io/badge/Rust-181818?style=flat-square&logo=rust&logoColor=FFFFFF)
+
 ## Selected projects
 
 ### Web applications
